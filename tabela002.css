@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+td {
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid black;
+    width: 50px;
+}
+table {
+    border-collapse: collapse;
+}
